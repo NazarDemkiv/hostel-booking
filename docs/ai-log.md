@@ -1,16 +1,12 @@
 # AI log
 
-One short entry per lab — a few honest lines are enough.
-If you did not use AI in a lab, write one line instead: "Lab 2 — AI not used."
-Never give an AI tool passwords, keys or other people's personal data.
+## Lab 1 — Requirements
 
-## Lab 1 — TODO: date
-
-| | |
+| Field | Content |
 |---|---|
-| **Tool** | _TODO: e.g. Claude, ChatGPT, Gemini, Copilot_ |
-| **What I asked** | _TODO: which files you gave it, and the prompt or a summary of it. Your own version was committed first._ |
-| **What I accepted** | _TODO: which findings, and how you checked them — e.g. against the checklist of the lab, or by rendering the diagram again_ |
-| **What I rejected, and why** | _TODO: at least one thing — an answer of an AI is a suggestion, not a fact_ |
-
-<!-- Copy the block above for Lab 2, Lab 3, Lab 4 and Lab 5. -->
+| Tool and model | Claude (Anthropic) |
+| What I asked | To explain what Lab 1 requires, and then, for the system "Hostel booking" (no. 13 in the list of ideas), to write the front page README, the PlantUML code of the use case diagram and the specification of the main use case, so that I can put them into my repository. |
+| What it produced | A front page with a description, a table of facts and three business rules (BR-1 to BR-3); the diagram code with five use cases (Find Available Bed, Book Bed, Cancel Reservation, Check In Guest, Block Bed for Maintenance), two human actors and the external system Payment Provider; the specification of UC2 Book Bed with 8 steps and 4 extensions (4a, 4b, 7a, 7b); this log. |
+| Own draft first? | No. The first version of all Lab 1 files was written by the AI, not by me. I did not make my own draft before asking, which is the order the course rules recommend. |
+| What I accepted | All of it, as it was written: the choice of use cases, the 8 steps and 4 extensions of UC2, the three business rules and the names (Guest, Receptionist, Payment Provider, Reservation and its states). |
+| What I rejected or changed, and why | Nothing so far. |
